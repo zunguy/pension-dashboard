@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="연금 대시보드">
+<meta name="theme-color" content="#080c14">
+<title>연금 펀드 대시보드</title>
+<link rel="manifest" href="manifest.json">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@300;400;500;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#080c14;--s1:#0e1420;--s2:#141c2e;--border:#1c2640;
+  --text:#dde4f0;--muted:#44536e;--gold:#e8b84b;--gold2:#f5d47a;
+  --up:#3ecf8e;--down:#f06468;--flat:#6b7fa0;
+  --safe:env(safe-area-inset-top,0px);
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:var(--bg);color:var(--text);font-family:'Noto Sans KR',sans-serif;overscroll-behavior:none}
+body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellipse 80% 50% at 20% -10%,rgba(232,184,75,.06) 0%,transparent 60%),radial-gradient(ellipse 60% 40% at 80% 110%,rgba(62,207,142,.04) 0%,transparent 55%);pointer-events:none;z-index:0}
+.app{position:relative;z-index:1;max-width:900px;margin:0 auto;padding:calc(var(--safe) + 24px) 20px 120px;min-height:100vh}
+.hdr{margin-bottom:36px}
+.hdr-eyebrow{font-family:'J​​​​​​​​​​​​​​​​
