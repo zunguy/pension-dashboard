@@ -1,0 +1,17 @@
+{
+  "name": "연금 펀드 대시보드",
+  "short_name": "연금펀드",
+  "description": "내 연금 펀드 기준가 모니터링",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080c14",
+  "theme_color": "#080c14",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
